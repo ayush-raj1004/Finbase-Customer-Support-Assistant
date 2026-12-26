@@ -113,7 +113,7 @@ Summary below, full report in [docs/evaluation_report.md](docs/evaluation_report
 Gemini run: `gemini-3.5-flash-lite`, 26 December 2026. Two development questions fell back to excerpts, so that column is not purely LLM. The questions were written by the author of the code.
 
 ## Deployment URL
-Live demo: https://finbase-customer-support-assistant-010q.onrender.com
+Live demo: https://finbase-customer-support-assistant-610q.onrender.com
 
 Hosted on Render's free plan, which sleeps when idle, so the first request can take 50 seconds or more.
 

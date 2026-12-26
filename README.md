@@ -86,7 +86,7 @@ Step-by-step Windows guide: [SETUP_WINDOWS.md](SETUP_WINDOWS.md).
 | Variable | Default | Meaning |
 |---|---|---|
 | `GEMINI_API_KEY` | empty | Enables AI answers |
-| `GEMINI_MODEL` | `gemini-3.7-flash` | Model ID |
+| `GEMINI_MODEL` | `gemini-3.5-flash-lite` | Model ID |
 | `LLM_TIMEOUT_SECONDS` | 30 | LLM timeout |
 | `TOP_K` | 5 | Chunks sent to the LLM |
 | `MIN_SIMILARITY` | 0.32 | Refusal threshold |
@@ -98,7 +98,7 @@ Backend (from `backend`): `uvicorn app.main:app --reload`
 Frontend (from `frontend`): `npm run dev`
 
 ## Evaluation methodology and results
-Summary below, full report in [docs/evaluation_report.md](docs/evaluation_report.md). These results are **without an LLM**.
+Summary below, full report in [docs/evaluation_report.md](docs/evaluation_report.md). These results are **without an LLM**. With Gemini (gemini-3.5-flash-lite): 24/26 development and 10/10 held-out answers correct.
 
 | Measure | Development (28) | Held-out (14) |
 |---|---|---|
@@ -108,7 +108,7 @@ Summary below, full report in [docs/evaluation_report.md](docs/evaluation_report
 | Unsupported questions refused | 2/2 | 3/4 |
 
 ## Deployment URL
-Not deployed yet. After deploying (see SETUP_WINDOWS.md) put your real URL here.
+Live demo: https://finbase-customer-support-assistant-010q.onrender.com (free plan, so the first request after idle time is slow).
 
 ## Limitations
 - The Gemini path is tested with a stand-in only, not against the real API.

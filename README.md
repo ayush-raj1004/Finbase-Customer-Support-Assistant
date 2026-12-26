@@ -98,25 +98,34 @@ Backend (from `backend`): `uvicorn app.main:app --reload`
 Frontend (from `frontend`): `npm run dev`
 
 ## Evaluation methodology and results
-Summary below, full report in [docs/evaluation_report.md](docs/evaluation_report.md). These results are **without an LLM**. With Gemini (gemini-3.5-flash-lite): 24/26 development and 10/10 held-out answers correct.
+Summary below, full report in [docs/evaluation_report.md](docs/evaluation_report.md). Retrieval does not use the LLM; answers were measured with and without it.
 
-| Measure | Development (28) | Held-out (14) |
+| Retrieval | Development (28) | Held-out (14) |
 |---|---|---|
 | Recall@5 | 0.945 | 0.862 |
 | MRR | 0.936 | 0.833 |
-| Answerable questions with all key facts and right document | 26/26 | 10/10 |
-| Unsupported questions refused | 2/2 | 3/4 |
+
+| Answers | Without LLM, dev | Without LLM, held-out | Gemini, dev | Gemini, held-out |
+|---|---|---|---|---|
+| Answerable questions with all key facts and right document | 26/26 | 10/10 | 24/26 | 10/10 |
+| Unsupported questions refused | 2/2 | 3/4 | 2/2 | 4/4 |
+
+Gemini run: `gemini-3.5-flash-lite`, 26 December 2026. Two development questions fell back to excerpts, so that column is not purely LLM. The questions were written by the author of the code.
 
 ## Deployment URL
-Live demo: https://finbase-customer-support-assistant-010q.onrender.com (free plan, so the first request after idle time is slow).
+Live demo: https://finbase-customer-support-assistant-010q.onrender.com
+
+Hosted on Render's free plan, which sleeps when idle, so the first request can take 50 seconds or more.
 
 ## Limitations
-- The Gemini path is tested with a stand-in only, not against the real API.
+- Gemini answers were checked for key facts, cited document, refusals and numbers only; faithfulness was not graded.
+- Gemini can drop one of two conflicting values (evaluation question Q09).
+- When Gemini is busy or unreachable, the app shows policy excerpts instead.
 - Without an LLM, answers are long excerpts and contradictions are not explained.
 - The unknown-product check is a simple rule; "NRI fixed deposit" is not refused without an LLM.
 - Chat history is in memory and is lost on restart.
 - The number check cannot catch a correct number used in the wrong condition.
-- The Docker image has not been built or tested.
+- The Docker image has been built and deployed on Render only.
 - English only.
 
 ## Future improvements

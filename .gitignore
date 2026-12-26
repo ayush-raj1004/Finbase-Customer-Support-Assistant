@@ -1,0 +1,10 @@
+.env
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+*.log
+backend/vector_store/
+backend/models/
+frontend/node_modules/
+frontend/dist/

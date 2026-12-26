@@ -1,0 +1,38 @@
+[
+  {
+    "turns": [
+      "What is the interest rate for a 1-year fixed deposit?",
+      "What about senior citizens?"
+    ],
+    "must_include": [
+      "8.00%"
+    ]
+  },
+  {
+    "turns": [
+      "What is the annual fee of the Luxe credit card?",
+      "And when is it waived?"
+    ],
+    "must_include": [
+      "₹1,20,000"
+    ]
+  },
+  {
+    "turns": [
+      "What is the foreclosure charge on a personal loan?",
+      "Is there any GST on it?"
+    ],
+    "must_include": [
+      "18%"
+    ]
+  },
+  {
+    "turns": [
+      "What are the UPI limits?",
+      "What documents are accepted for KYC?"
+    ],
+    "must_include": [
+      "Aadhaar"
+    ]
+  }
+]

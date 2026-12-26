@@ -1,0 +1,11 @@
+services:
+  - type: web
+    name: finbase-support-assistant
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    envVars:
+      - key: GEMINI_API_KEY
+        sync: false          # you type it in the Render dashboard; it is never stored in Git
+      - key: GEMINI_MODEL
+        value: gemini-3.7-flash

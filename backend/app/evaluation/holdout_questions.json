@@ -1,0 +1,156 @@
+[
+  {
+    "id": "H01",
+    "question": "How long is a Minimum KYC account valid?",
+    "answerable": true,
+    "expected_source": "sample_6.pdf",
+    "evidence": [
+      "valid for 12 months"
+    ],
+    "must_include": [
+      "12 months"
+    ]
+  },
+  {
+    "id": "H02",
+    "question": "When does an account become dormant?",
+    "answerable": true,
+    "expected_source": "sample_6.pdf",
+    "evidence": [
+      "24 continuous months"
+    ],
+    "must_include": [
+      "24"
+    ]
+  },
+  {
+    "id": "H03",
+    "question": "What is the smallest amount of digital gold I can buy?",
+    "answerable": true,
+    "expected_source": "sample_1.pdf",
+    "evidence": [
+      "as low as ₹10.",
+      "as low as ₹10 "
+    ],
+    "must_include": [
+      "₹10"
+    ]
+  },
+  {
+    "id": "H04",
+    "question": "How much is the cash advance fee on a credit card?",
+    "answerable": true,
+    "expected_source": "sample_3.pdf",
+    "evidence": [
+      "2.5% of"
+    ],
+    "must_include": [
+      "2.5%",
+      "₹300"
+    ]
+  },
+  {
+    "id": "H05",
+    "question": "What is the charge if my EMI bounces?",
+    "answerable": true,
+    "expected_source": "sample_5.pdf",
+    "evidence": [
+      "₹500"
+    ],
+    "must_include": [
+      "₹500"
+    ]
+  },
+  {
+    "id": "H06",
+    "question": "How much can I send through IMPS in one day?",
+    "answerable": true,
+    "expected_source": "sample_4.pdf",
+    "evidence": [
+      "₹5,00,000"
+    ],
+    "must_include": [
+      "₹5,00,000"
+    ]
+  },
+  {
+    "id": "H07",
+    "question": "How soon do I get the No Objection Certificate after closing a loan?",
+    "answerable": true,
+    "expected_source": "sample_5.pdf",
+    "evidence": [
+      "within 3 business days"
+    ],
+    "must_include": [
+      "3 business days"
+    ]
+  },
+  {
+    "id": "H08",
+    "question": "What is the late payment fee if my card balance is 8000 rupees?",
+    "answerable": true,
+    "expected_source": "sample_3.pdf",
+    "evidence": [
+      "₹5,001 - ₹10,000"
+    ],
+    "must_include": [
+      "₹750"
+    ]
+  },
+  {
+    "id": "H09",
+    "question": "Where do I escalate a loan complaint that support has not resolved?",
+    "answerable": true,
+    "expected_source": "sample_5.pdf",
+    "evidence": [
+      "grievance.loans@finbase.com"
+    ],
+    "must_include": [
+      "grievance.loans@finbase.com"
+    ]
+  },
+  {
+    "id": "H10",
+    "question": "I am self-employed. What monthly income do I need for a personal loan?",
+    "answerable": true,
+    "expected_source": "sample_5.pdf",
+    "evidence": [
+      "₹35,000"
+    ],
+    "must_include": [
+      "₹35,000"
+    ]
+  },
+  {
+    "id": "H11",
+    "question": "Does FinBase sell health insurance?",
+    "answerable": false,
+    "expected_source": null,
+    "evidence": [],
+    "must_include": []
+  },
+  {
+    "id": "H12",
+    "question": "What is the interest rate on a gold loan?",
+    "answerable": false,
+    "expected_source": null,
+    "evidence": [],
+    "must_include": []
+  },
+  {
+    "id": "H13",
+    "question": "Can I open an NRI fixed deposit in US dollars?",
+    "answerable": false,
+    "expected_source": null,
+    "evidence": [],
+    "must_include": []
+  },
+  {
+    "id": "H14",
+    "question": "Who won the last cricket world cup?",
+    "answerable": false,
+    "expected_source": null,
+    "evidence": [],
+    "must_include": []
+  }
+]

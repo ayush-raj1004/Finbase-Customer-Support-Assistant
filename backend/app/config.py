@@ -21,7 +21,7 @@ class Settings:
     model_dir: Path = field(default_factory=lambda: _path("EMBEDDING_MODEL_DIR", "models/all-MiniLM-L6-v2"))
     frontend_dist: Path = field(default_factory=lambda: _path("FRONTEND_DIST", "../frontend/dist"))
     gemini_api_key: str = field(default_factory=lambda: os.getenv("GEMINI_API_KEY", "").strip())
-    gemini_model: str = field(default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-3.7-flash"))
+    gemini_model: str = field(default_factory=lambda: os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite"))
     llm_timeout_s: float = field(default_factory=lambda: float(os.getenv("LLM_TIMEOUT_SECONDS", "30")))
     top_k: int = field(default_factory=lambda: int(os.getenv("TOP_K", "5")))
     min_similarity: float = field(default_factory=lambda: float(os.getenv("MIN_SIMILARITY", "0.32")))

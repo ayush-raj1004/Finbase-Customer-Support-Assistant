@@ -8,4 +8,4 @@ services:
       - key: GEMINI_API_KEY
         sync: false          # you type it in the Render dashboard; it is never stored in Git
       - key: GEMINI_MODEL
-        value: gemini-3.7-flash
+        value: gemini-3.5-flash-lite
